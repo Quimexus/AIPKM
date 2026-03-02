@@ -1,0 +1,1 @@
+Attempting to create a program to play Pokemon Blue using machine learning. Originally started using only screenshots from the screen, but soon switched to also including directly reading values from memory for other statistics like Pokemon levels, location, and gym badge amounts in the training data.
